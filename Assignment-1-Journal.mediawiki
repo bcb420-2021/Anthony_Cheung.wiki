@@ -4,6 +4,9 @@
 * followed instructions on Quercus to join BCB420 on Github
 * added links on class wiki to individualized repository established by instructor
 * missed Github invitation for collaboration on own wiki page resulting in delay of setup of course wiki, journal
-* followed instructions for setup of Docker
+* followed instructions for setup of Docker (had to update WSL)
+
+== Other ==
+* continue working on algorithmic thinking problems
 
 ;Time estimated: 3h; Time actual: 5 h; Date start: 13 Jan; Date end: 15 Jan
