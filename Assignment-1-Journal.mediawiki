@@ -1,4 +1,4 @@
-= Assignment 1 Journal =
+= Account set up =
 
 == Course setup ==
 * followed instructions on Quercus to join BCB420 on Github
