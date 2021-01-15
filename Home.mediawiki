@@ -1,0 +1,8 @@
+Welcome to my wiki, here I will be documenting my journey through BCB420!
+
+= About me =
+I am a 4th year student enrolled in neuroscience minoring in astronomy; dog person
+I am also taking a course at my part-time work
+
+= Journal entries (in chronological order) =
+[[Assignment 1 Journal]]

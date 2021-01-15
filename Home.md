@@ -1,1 +1,0 @@
-Welcome to my wiki, here I will be documenting my journey through BCB420!
