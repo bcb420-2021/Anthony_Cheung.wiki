@@ -6,9 +6,6 @@
 * missed Github invitation for collaboration on own wiki page resulting in delay of setup of course wiki, journal
 * followed instructions for setup of Docker
 * problems with password on localhost:8787
-
-== Other ==
-* continue working on algorithmic thinking problems
-* regret life choice of Windows 10
+* reset docker
 
 ;Time estimated: 3h; Time actual: 5 h; Date start: 13 Jan; Date end: 15 Jan
