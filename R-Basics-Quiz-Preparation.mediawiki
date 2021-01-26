@@ -1,0 +1,4 @@
+* completed exercises for R from course Quercus
+* attempted practice quiz (closed, but self-timed)
+* what went well: mostly straightforward
+* what didn't go so well: don't mix up with Python (i.e. indices start at 1 in R!!!, both directions!!!)
