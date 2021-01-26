@@ -1,2 +1,1 @@
-* continue working on algorithmic thinking problems
-* regret life choice of Windows 10
+* algorithmic thinking: minimize loops and slow sequences for faster execution time (numpy arrays in R?)
